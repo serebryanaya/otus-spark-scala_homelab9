@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.IndexToString","timestamp":1768150772415,"sparkVersion":"3.3.2","uid":"idxToStr_e552b68c24c7","paramMap":{"outputCol":"predictedSpecies","inputCol":"prediction","labels":["setosa","versicolor","virginica"]},"defaultParamMap":{"outputCol":"idxToStr_e552b68c24c7__output"}}

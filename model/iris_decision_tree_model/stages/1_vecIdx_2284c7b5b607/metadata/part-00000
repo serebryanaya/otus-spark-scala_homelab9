@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorIndexerModel","timestamp":1768150771852,"sparkVersion":"3.3.2","uid":"vecIdx_2284c7b5b607","paramMap":{"inputCol":"features","maxCategories":4,"outputCol":"indexedFeatures"},"defaultParamMap":{"handleInvalid":"error","maxCategories":20,"outputCol":"vecIdx_2284c7b5b607__output"}}
